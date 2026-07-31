@@ -19,3 +19,6 @@ This is a very human challenge, but AI makes it worse — it lowers the bar for 
 
 ## Solution
 Limit work in progress. Finish, review, and learn before opening the next loop.
+
+## Related Patterns
+Causes Flying Blind.
